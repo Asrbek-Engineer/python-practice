@@ -13,3 +13,4 @@ new_dict_names.csv
 17_pandas/data/
 18_requests/comic.png
 18_requests/data/
+*_recall.py
